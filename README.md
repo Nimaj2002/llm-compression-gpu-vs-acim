@@ -11,6 +11,7 @@ GPU numbers are measured. Converter accuracy and HARP costs are simulated, and c
 
 | Folder | Contents |
 |---|---|
+| `report/report.pdf` | The project report (IEEE format) |
 | `experiments/gpt2/` | Converter cost model, accuracy simulator, search, notebooks, results |
 | `experiments/granite/` | Granite and SmolLM2 modules, notebooks 01–16, results |
 | `experiments/harp/` | Granite patch for HARP, sweeps, notes, results |
