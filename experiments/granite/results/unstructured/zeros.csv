@@ -1,0 +1,4 @@
+variant,sparsity,zero_columns,columns,zero_tiles,tiles
+wanda50_nolora,0.5,142,532480,0,9600
+wanda50_lora,0.5,142,532480,0,9600
+wanda70_lora,0.7,165,532480,0,9600

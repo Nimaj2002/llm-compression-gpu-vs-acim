@@ -1,0 +1,11 @@
+variant,ffn,bits,ppl,windows
+dense,8192,ideal,16.835,16
+dense,8192,8,21.493,16
+dense,8192,6,302.056,16
+dense,8192,5,3327.244,16
+dense,8192,4,5834499.165,16
+pruned4096_lora,4096,ideal,16.055,16
+pruned4096_lora,4096,8,22.672,16
+pruned4096_lora,4096,6,535.67,16
+pruned4096_lora,4096,5,1807.312,16
+pruned4096_lora,4096,4,74480.895,16

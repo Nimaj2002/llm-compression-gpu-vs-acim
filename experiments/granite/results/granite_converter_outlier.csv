@@ -1,0 +1,24 @@
+variant,ffn,method,frac,alpha,bits,ppl,windows,note
+dense,8192,ideal,,,16,16.835,16,
+dense,8192,plain,0.0,,8,21.493,16,
+dense,8192,plain,0.0,,6,302.056,16,
+dense,8192,split,0.002,,8,16.967,16,
+dense,8192,split,0.002,,6,nan,16,unstable (NaN in some windows)
+dense,8192,split,0.002,,5,nan,16,unstable (NaN in some windows)
+dense,8192,split,0.002,,4,38844.458,16,
+dense,8192,split,0.005,,6,18.833,16,
+dense,8192,split,0.005,,5,33.944,16,
+dense,8192,split,0.005,,4,4164.594,16,
+dense,8192,split,0.01,,8,16.943,16,
+dense,8192,split,0.01,,6,18.53,16,
+dense,8192,split,0.01,,5,26.944,16,
+dense,8192,split,0.02,,6,18.299,16,
+dense,8192,split,0.02,,5,23.82,16,
+pruned4096_lora,4096,ideal,,,16,16.055,16,from notebook 05
+pruned4096_lora,4096,plain,0.0,,8,22.672,16,from notebook 05
+pruned4096_lora,4096,plain,0.0,,6,535.67,16,from notebook 05
+pruned4096_lora,4096,split,0.01,,8,16.127,16,
+pruned4096_lora,4096,split,0.01,,6,111.309,16,
+pruned4096_lora,4096,split,0.01,,5,401.956,16,
+pruned4096_lora,4096,split,0.005,,6,172.312,16,
+pruned4096_lora,4096,split,0.02,,5,50.367,16,

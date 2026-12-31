@@ -1,0 +1,11 @@
+params,dense_best_energy,pruned_energy,dense_best_area,pruned_area
+default,0.711,0.773,0.847,0.78
+ADC share x0.5,0.807,0.773,0.901,0.78
+ADC share x1.5,0.624,0.773,0.792,0.78
+ADC share x0.25 (converters cheap),0.859,0.773,0.928,0.78
+power floor 0.05,0.699,0.773,0.847,0.78
+power floor 0.30,0.76,0.773,0.847,0.78
+area floor 0.6,0.711,0.773,0.912,0.78
+no time scaling (E ~ power),0.753,0.773,0.847,0.78
+optimistic converters (ADC 70% / DAC 20% power),0.628,0.773,0.847,0.78
+pessimistic converters (ADC 20% / DAC 5% power),0.886,0.773,0.95,0.78
